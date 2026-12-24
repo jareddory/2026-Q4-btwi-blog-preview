@@ -1,0 +1,56 @@
+/* Draft-preview additions only. The live BTWI theme CSS is otherwise unchanged. */
+
+.draft-preview-banner {
+  position: relative;
+  z-index: 10001;
+  background: #7a1f1f;
+  color: #fff;
+  text-align: center;
+  padding: 0.7rem 1rem;
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.draft-preview-banner strong {
+  letter-spacing: 0.04em;
+}
+
+/* Keep the live header aligned with the page after the draft banner.
+   The theme header is position:absolute, so anchor it to the site shell
+   that already starts below the banner. */
+body.draft-preview #sb-site {
+  position: relative;
+}
+
+body.draft-preview #header {
+  top: 0;
+}
+
+.draft-photo-placeholder,
+.draft-outage-placeholder {
+  display: block;
+  margin: 1.25rem 0;
+  padding: 1.4rem 1rem;
+  border: 2px dashed #8a6d3b;
+  background: #fff8e8;
+  color: #6b4f1d;
+  font-family: Georgia, serif;
+  font-size: 1.05rem;
+  text-align: center;
+}
+
+.draft-outage-placeholder {
+  border-color: #7a1f1f;
+  background: #fdeeee;
+  color: #7a1f1f;
+  text-align: left;
+}
+
+.draft-note {
+  font-style: italic;
+}
+
+.list-blog-header .draft-photo-placeholder {
+  margin-top: 0;
+}
